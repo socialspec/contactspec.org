@@ -1,6 +1,8 @@
 main:
   - label: APIs
     href: https://socialspec.org/
+  - label: Docs
+    href: /docs
   - label: News
     href: https://socialspec.org/news
   - label: GitHub
@@ -11,6 +13,8 @@ main:
 mobile:
   - label: APIs
     href: https://socialspec.org/
+  - label: Docs
+    href: /docs
   - label: News
     href: https://socialspec.org/news
   - label: About
